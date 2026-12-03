@@ -1,0 +1,20 @@
+variable,descripcion,tipo,escala,valores_o_unidad,rol
+id,Codigo anonimo del paciente,Cualitativa,Nominal,DM2-001 a DM2-260,Identificador
+edad,Edad cumplida,Cuantitativa discreta,Razon,Anos,Independiente
+sexo,Sexo biologico,Cualitativa,Nominal,Femenino / Masculino,Independiente
+grado_instruccion,Maximo nivel educativo alcanzado,Cualitativa,Ordinal,Primaria / Secundaria / Superior,Independiente
+estado_civil,Situacion conyugal,Cualitativa,Nominal,Con pareja / Sin pareja,Independiente
+tiempo_enfermedad,Anos desde el diagnostico de DM2,Cuantitativa discreta,Razon,Anos,Independiente
+imc,Indice de masa corporal (peso/talla al cuadrado),Cuantitativa continua,Razon,kg/m2,Independiente
+estado_nutricional,Clasificacion OMS del IMC,Cualitativa,Ordinal,Normal (<25) / Sobrepeso (25-29.9) / Obesidad (>=30),Independiente
+actividad_fisica,Actividad fisica moderada >= 150 min/semana,Cualitativa,Nominal,Activo / Inactivo,Independiente
+tratamiento,Esquema farmacologico actual,Cualitativa,Nominal,ADO / Insulina / ADO + insulina,Independiente
+hipertension,Diagnostico de hipertension arterial,Cualitativa,Nominal,Si / No,Independiente
+mg1,Morisky-Green 1: se olvida alguna vez de tomar los medicamentos,Cualitativa,Nominal,Si / No (respuesta adherente: No),Instrumento
+mg2,Morisky-Green 2: toma los medicamentos a la hora indicada,Cualitativa,Nominal,Si / No (respuesta adherente: Si),Instrumento
+mg3,Morisky-Green 3: cuando se encuentra bien deja de tomar la medicacion,Cualitativa,Nominal,Si / No (respuesta adherente: No),Instrumento
+mg4,Morisky-Green 4: si alguna vez le sienta mal deja de tomarla,Cualitativa,Nominal,Si / No (respuesta adherente: No),Instrumento
+adherencia,Adherente si responde correctamente los 4 items,Cualitativa,Nominal,Adherente / No adherente,Independiente
+glucosa_ayunas,Glucosa plasmatica en ayunas,Cuantitativa continua,Razon,mg/dL,Descriptiva
+hba1c,Hemoglobina glucosilada,Cuantitativa continua,Razon,%,Desenlace (continua)
+control_glucemico,Control segun meta ADA 2026,Cualitativa,Nominal,Adecuado (HbA1c < 7 %) / Inadecuado (HbA1c >= 7 %),Dependiente

@@ -1,24 +1,82 @@
-# Sistematización de Métodos Estadísticos
+# Factores asociados al control glucémico inadecuado en pacientes con diabetes mellitus tipo 2 – Lima, 2026
+
+> **Proyecto académico** del curso de Métodos Estadísticos (Universidad Privada San Juan Bautista).
+> La base de datos es **simulada** con fines exclusivamente educativos: no contiene información de pacientes reales
+> y sus resultados no deben usarse para tomar decisiones clínicas.
+
 ## Descripción del proyecto
-Repositorio destinado a la documentación del proceso de
-análisis de datos mediante métodos estadísticos, utilizando
-documentos reproducibles.
+
+Estudio **observacional, analítico y de corte transversal** que documenta, de forma reproducible, todo el proceso
+de una investigación en estadística médica: protocolo, instrumento de recolección, base de datos, análisis
+descriptivo e inferencial, resultados, informe final y referencias.
+
+**Pregunta de investigación:** ¿Cuáles son los factores asociados al control glucémico inadecuado (HbA1c ≥ 7 %)
+en pacientes con diabetes mellitus tipo 2 (DM2) atendidos en consultorio externo de un hospital público de Lima
+Metropolitana en 2026?
+
 ## Objetivo general
-Sistematizar los procedimientos de análisis estadístico
-para facilitar la interpretación, organización y
-reproducción de los resultados.
+
+Determinar la prevalencia de control glucémico inadecuado y sus factores asociados en pacientes con DM2 atendidos
+en consultorio externo de un hospital público de Lima Metropolitana, 2026.
+
 ## Objetivos específicos
-- Organizar y preparar bases de datos.
-- Aplicar métodos estadísticos descriptivos e inferenciales.
-- Elaborar tablas y gráficos estadísticos.
-- Interpretar los resultados obtenidos.
-- Documentar los procedimientos de análisis.
-## Metodología
-1. Recolección de datos.
-2. Limpieza y preparación de datos.
-3. Análisis estadístico descriptivo.
-4. Análisis estadístico inferencial.
-5. Visualización de resultados.
-6. Interpretación y conclusiones.
+
+- Estimar la prevalencia de control glucémico inadecuado según la meta de HbA1c < 7 % (ADA 2026).
+- Describir las características sociodemográficas y clínicas de los pacientes.
+- Evaluar la asociación entre la adherencia al tratamiento (test de Morisky-Green) y el control glucémico.
+- Evaluar la asociación de la actividad física, el tipo de tratamiento, el tiempo de enfermedad y el estado
+  nutricional con el control glucémico.
+- Estimar razones de prevalencia ajustadas mediante regresión de Poisson con varianza robusta.
+
+## Metodología (resumen)
+
+| Aspecto | Detalle |
+|---|---|
+| Diseño | Observacional, analítico, transversal |
+| Población | Adultos con DM2 en consultorio externo de endocrinología |
+| Muestra | 260 pacientes (proporción esperada 68 %, precisión 6 %, pérdidas 10 %) |
+| Variable dependiente | Control glucémico: adecuado (HbA1c < 7 %) / inadecuado (HbA1c ≥ 7 %) |
+| Instrumento | Ficha de recolección de datos + test de Morisky-Green-Levine |
+| Análisis | Frecuencias, medidas de resumen, chi cuadrado, t de Student, U de Mann-Whitney, Poisson con varianza robusta |
+| Software | Python 3 (pandas, SciPy, matplotlib) y Excel |
+
+## Resultados principales
+
+- **Prevalencia de control inadecuado: 63.5 %** (165 de 260; IC 95 %: 57.5–69.1 %). HbA1c media: 7.38 %.
+- Factores asociados en el modelo ajustado (razón de prevalencia ajustada, IC 95 %):
+  - **No adherencia al tratamiento:** RPa 1.75 (1.43–2.15)
+  - **Inactividad física:** RPa 1.43 (1.16–1.76)
+  - **Uso de insulina:** RPa 1.26 (1.07–1.48)
+- Sexo, edad, estado nutricional, hipertensión y tiempo de enfermedad no mostraron asociación significativa.
+
+El detalle está en [05_resultados](05_resultados/) y en el [informe final](06_informe_final/).
+
+## Estructura del repositorio
+
+| Carpeta | Contenido |
+|---|---|
+| [01_protocolo](01_protocolo/) | Planteamiento del problema, objetivos, justificación, hipótesis y metodología |
+| [02_instrumentos](02_instrumentos/) | Ficha de recolección, test de Morisky-Green y diccionario de variables |
+| [03_base_de_datos](03_base_de_datos/) | Base de datos simulada en Excel y CSV |
+| [04_analisis_estadistico](04_analisis_estadistico/) | Plan de análisis y libro de Excel con tablas y gráficos |
+| [05_resultados](05_resultados/) | Tablas, figuras e interpretación de resultados |
+| [06_informe_final](06_informe_final/) | Informe académico en Word y PDF |
+| [07_referencias](07_referencias/) | Referencias y matriz bibliográfica |
+| [scripts](scripts/) | Código reproducible (simulación, análisis e informe) |
+| datos, documentos, graficos, resultados | Carpetas heredadas de la plantilla del curso |
+
+## Cómo reproducir el análisis
+
+```bash
+pip install -r requirements.txt
+python scripts/01_simular_base_datos.py     # genera la base simulada (semilla 2026)
+python scripts/02_analisis_estadistico.py   # tablas, figuras y Excel de análisis
+python scripts/03_generar_informe.py        # informe final en Word (y PDF si hay LibreOffice)
+```
+
+Además, el flujo de **GitHub Actions** (`.github/workflows/analisis.yml`) ejecuta los tres scripts
+automáticamente cada vez que se modifica el código y guarda los resultados en el repositorio.
+
 ## Estado del proyecto
-En desarrollo.
+
+Versión 1.0 – completo (datos simulados).
