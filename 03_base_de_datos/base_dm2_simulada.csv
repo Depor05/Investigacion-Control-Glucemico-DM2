@@ -1,0 +1,261 @@
+﻿id,edad,sexo,grado_instruccion,estado_civil,tiempo_enfermedad,imc,actividad_fisica,tratamiento,hipertension,mg1,mg2,mg3,mg4,glucosa_ayunas,hba1c,estado_nutricional,adherencia,control_glucemico
+DM2-001,51,Femenino,Secundaria,Con pareja,4,24.1,Inactivo,ADO,No,No,Sí,Sí,No,201,8.0,Normal,No adherente,Inadecuado
+DM2-002,63,Femenino,Primaria,Sin pareja,5,33.9,Inactivo,ADO + insulina,No,Sí,Sí,Sí,Sí,238,8.6,Obesidad,No adherente,Inadecuado
+DM2-003,39,Femenino,Secundaria,Con pareja,14,33.4,Activo,ADO,No,No,Sí,Sí,No,158,7.8,Obesidad,No adherente,Inadecuado
+DM2-004,75,Femenino,Secundaria,Con pareja,11,30.9,Inactivo,Insulina,No,No,Sí,Sí,No,168,6.2,Obesidad,No adherente,Adecuado
+DM2-005,67,Masculino,Secundaria,Sin pareja,13,33.1,Inactivo,ADO + insulina,No,No,Sí,No,No,248,10.2,Obesidad,Adherente,Inadecuado
+DM2-006,57,Femenino,Superior,Sin pareja,3,35.0,Inactivo,ADO,Sí,No,No,Sí,No,166,8.6,Obesidad,No adherente,Inadecuado
+DM2-007,57,Femenino,Superior,Sin pareja,12,35.4,Inactivo,ADO + insulina,No,No,Sí,No,No,197,8.4,Obesidad,Adherente,Inadecuado
+DM2-008,63,Masculino,Primaria,Con pareja,8,36.5,Inactivo,ADO,No,No,Sí,No,No,227,9.3,Obesidad,Adherente,Inadecuado
+DM2-009,57,Masculino,Superior,Con pareja,2,25.4,Activo,ADO,No,No,No,No,Sí,160,8.2,Sobrepeso,No adherente,Inadecuado
+DM2-010,58,Masculino,Secundaria,Con pareja,14,25.1,Inactivo,ADO + insulina,No,No,Sí,No,No,189,8.2,Sobrepeso,Adherente,Inadecuado
+DM2-011,68,Masculino,Primaria,Sin pareja,4,34.6,Inactivo,ADO,No,Sí,No,No,No,146,8.4,Obesidad,No adherente,Inadecuado
+DM2-012,66,Masculino,Secundaria,Sin pareja,12,26.8,Activo,ADO,Sí,No,Sí,No,No,226,8.2,Sobrepeso,Adherente,Inadecuado
+DM2-013,59,Femenino,Secundaria,Sin pareja,3,20.7,Inactivo,ADO,No,Sí,No,Sí,No,171,7.8,Normal,No adherente,Inadecuado
+DM2-014,59,Masculino,Superior,Sin pareja,10,26.7,Inactivo,ADO,No,No,Sí,No,No,108,5.4,Sobrepeso,Adherente,Adecuado
+DM2-015,62,Femenino,Superior,Con pareja,4,33.4,Inactivo,Insulina,Sí,No,Sí,No,No,141,5.8,Obesidad,Adherente,Adecuado
+DM2-016,53,Femenino,Primaria,Sin pareja,2,26.6,Inactivo,ADO,No,No,Sí,No,No,192,8.3,Sobrepeso,Adherente,Inadecuado
+DM2-017,56,Masculino,Secundaria,Sin pareja,9,32.3,Inactivo,ADO + insulina,No,Sí,Sí,No,No,167,8.4,Obesidad,No adherente,Inadecuado
+DM2-018,66,Femenino,Superior,Con pareja,13,30.2,Inactivo,ADO + insulina,No,No,Sí,No,No,146,8.2,Obesidad,Adherente,Inadecuado
+DM2-019,59,Masculino,Secundaria,Con pareja,7,22.6,Inactivo,ADO,No,No,Sí,No,No,160,6.7,Normal,Adherente,Adecuado
+DM2-020,45,Femenino,Superior,Con pareja,9,30.9,Inactivo,ADO,No,Sí,No,Sí,No,215,8.5,Obesidad,No adherente,Inadecuado
+DM2-021,55,Femenino,Secundaria,Sin pareja,2,28.8,Activo,ADO,No,Sí,No,Sí,No,116,6.0,Sobrepeso,No adherente,Adecuado
+DM2-022,67,Femenino,Primaria,Sin pareja,9,26.3,Inactivo,ADO,No,No,Sí,No,No,119,7.3,Sobrepeso,Adherente,Inadecuado
+DM2-023,57,Femenino,Secundaria,Con pareja,4,22.2,Inactivo,ADO,No,No,No,No,No,110,5.2,Normal,No adherente,Adecuado
+DM2-024,58,Masculino,Secundaria,Sin pareja,16,36.1,Activo,Insulina,No,No,Sí,No,No,162,7.3,Obesidad,Adherente,Inadecuado
+DM2-025,67,Masculino,Superior,Con pareja,8,24.6,Activo,ADO,No,No,No,Sí,Sí,122,5.4,Normal,No adherente,Adecuado
+DM2-026,80,Femenino,Secundaria,Sin pareja,1,19.4,Inactivo,ADO + insulina,No,Sí,Sí,Sí,No,154,7.6,Normal,No adherente,Inadecuado
+DM2-027,52,Femenino,Primaria,Con pareja,11,32.6,Inactivo,ADO,No,No,Sí,No,No,123,7.5,Obesidad,Adherente,Inadecuado
+DM2-028,75,Femenino,Secundaria,Sin pareja,6,26.7,Inactivo,ADO + insulina,No,No,Sí,Sí,No,162,7.7,Sobrepeso,No adherente,Inadecuado
+DM2-029,46,Femenino,Secundaria,Con pareja,1,34.2,Inactivo,ADO,No,No,Sí,No,No,171,7.0,Obesidad,Adherente,Inadecuado
+DM2-030,62,Femenino,Secundaria,Con pareja,2,28.3,Activo,ADO,Sí,No,Sí,No,No,125,5.2,Sobrepeso,Adherente,Adecuado
+DM2-031,47,Femenino,Superior,Con pareja,6,28.7,Inactivo,ADO,No,Sí,Sí,Sí,Sí,129,6.4,Sobrepeso,No adherente,Adecuado
+DM2-032,75,Femenino,Secundaria,Sin pareja,7,31.5,Inactivo,ADO,Sí,No,Sí,No,Sí,150,7.3,Obesidad,No adherente,Inadecuado
+DM2-033,69,Femenino,Secundaria,Sin pareja,12,29.3,Activo,ADO,No,No,Sí,No,No,106,6.7,Sobrepeso,Adherente,Adecuado
+DM2-034,73,Femenino,Superior,Con pareja,6,29.3,Inactivo,ADO,Sí,No,Sí,No,Sí,198,7.6,Sobrepeso,No adherente,Inadecuado
+DM2-035,50,Femenino,Secundaria,Sin pareja,2,33.8,Inactivo,ADO + insulina,No,Sí,Sí,Sí,No,124,6.3,Obesidad,No adherente,Adecuado
+DM2-036,68,Masculino,Superior,Con pareja,2,24.6,Activo,ADO,No,No,Sí,No,No,147,7.3,Normal,Adherente,Inadecuado
+DM2-037,54,Femenino,Secundaria,Con pareja,9,31.3,Activo,ADO,No,No,Sí,No,No,123,6.6,Obesidad,Adherente,Adecuado
+DM2-038,55,Masculino,Secundaria,Con pareja,9,30.1,Inactivo,ADO + insulina,No,No,Sí,No,No,220,9.6,Obesidad,Adherente,Inadecuado
+DM2-039,66,Masculino,Primaria,Con pareja,2,21.4,Inactivo,ADO,Sí,No,Sí,No,Sí,192,8.0,Normal,No adherente,Inadecuado
+DM2-040,70,Femenino,Primaria,Con pareja,3,33.9,Activo,ADO + insulina,No,No,Sí,No,No,177,8.1,Obesidad,Adherente,Inadecuado
+DM2-041,62,Femenino,Secundaria,Sin pareja,17,32.3,Inactivo,ADO + insulina,No,No,Sí,Sí,Sí,256,9.5,Obesidad,No adherente,Inadecuado
+DM2-042,53,Femenino,Primaria,Con pareja,9,35.9,Inactivo,Insulina,No,No,Sí,No,No,177,7.3,Obesidad,Adherente,Inadecuado
+DM2-043,51,Femenino,Primaria,Sin pareja,5,26.8,Inactivo,ADO,No,No,Sí,No,No,151,6.6,Sobrepeso,Adherente,Adecuado
+DM2-044,76,Femenino,Secundaria,Con pareja,6,23.8,Inactivo,ADO + insulina,No,No,No,No,No,234,8.8,Normal,No adherente,Inadecuado
+DM2-045,67,Masculino,Secundaria,Con pareja,2,42.9,Activo,ADO,No,Sí,Sí,No,No,113,6.5,Obesidad,No adherente,Adecuado
+DM2-046,68,Masculino,Primaria,Con pareja,2,24.1,Inactivo,ADO,Sí,No,Sí,No,No,106,5.2,Normal,Adherente,Adecuado
+DM2-047,84,Femenino,Primaria,Con pareja,12,25.2,Inactivo,ADO + insulina,No,No,Sí,No,No,183,7.4,Sobrepeso,Adherente,Inadecuado
+DM2-048,51,Masculino,Secundaria,Con pareja,13,31.3,Inactivo,ADO,No,No,Sí,No,Sí,212,8.4,Obesidad,No adherente,Inadecuado
+DM2-049,88,Femenino,Secundaria,Sin pareja,3,26.8,Inactivo,ADO,Sí,Sí,No,No,Sí,162,7.6,Sobrepeso,No adherente,Inadecuado
+DM2-050,88,Masculino,Secundaria,Sin pareja,13,30.7,Inactivo,Insulina,Sí,Sí,Sí,No,No,191,9.2,Obesidad,No adherente,Inadecuado
+DM2-051,78,Femenino,Primaria,Con pareja,4,22.7,Inactivo,ADO,Sí,No,No,No,Sí,188,9.6,Normal,No adherente,Inadecuado
+DM2-052,69,Femenino,Superior,Con pareja,8,21.0,Activo,ADO + insulina,No,No,Sí,No,No,113,5.2,Normal,Adherente,Adecuado
+DM2-053,53,Masculino,Primaria,Sin pareja,10,26.3,Inactivo,ADO,No,No,Sí,No,No,213,9.1,Sobrepeso,Adherente,Inadecuado
+DM2-054,71,Masculino,Secundaria,Con pareja,4,31.9,Inactivo,ADO,No,No,Sí,No,No,162,7.4,Obesidad,Adherente,Inadecuado
+DM2-055,55,Femenino,Secundaria,Con pareja,11,28.6,Activo,ADO + insulina,No,No,Sí,No,No,161,7.1,Sobrepeso,Adherente,Inadecuado
+DM2-056,60,Masculino,Secundaria,Sin pareja,12,34.3,Inactivo,ADO + insulina,No,No,Sí,No,No,133,6.3,Obesidad,Adherente,Adecuado
+DM2-057,57,Femenino,Superior,Con pareja,2,27.6,Inactivo,ADO,No,Sí,Sí,No,No,157,7.5,Sobrepeso,No adherente,Inadecuado
+DM2-058,63,Masculino,Primaria,Con pareja,4,29.7,Activo,ADO + insulina,Sí,No,Sí,No,Sí,211,8.4,Sobrepeso,No adherente,Inadecuado
+DM2-059,74,Masculino,Primaria,Con pareja,2,24.6,Activo,Insulina,Sí,No,No,Sí,Sí,133,7.3,Normal,No adherente,Inadecuado
+DM2-060,54,Femenino,Primaria,Con pareja,10,22.1,Activo,ADO,No,No,Sí,No,No,104,6.1,Normal,Adherente,Adecuado
+DM2-061,49,Masculino,Superior,Sin pareja,4,23.2,Inactivo,Insulina,Sí,No,Sí,No,Sí,137,7.4,Normal,No adherente,Inadecuado
+DM2-062,49,Femenino,Secundaria,Sin pareja,2,25.1,Inactivo,ADO,No,No,Sí,No,No,106,5.6,Sobrepeso,Adherente,Adecuado
+DM2-063,49,Masculino,Superior,Con pareja,7,37.8,Activo,ADO + insulina,No,Sí,Sí,Sí,Sí,217,8.7,Obesidad,No adherente,Inadecuado
+DM2-064,44,Masculino,Primaria,Con pareja,3,22.9,Inactivo,ADO,No,No,Sí,No,No,149,7.4,Normal,Adherente,Inadecuado
+DM2-065,50,Masculino,Secundaria,Sin pareja,3,24.7,Activo,ADO,No,Sí,Sí,No,No,189,8.1,Normal,No adherente,Inadecuado
+DM2-066,74,Masculino,Superior,Sin pareja,14,35.1,Activo,ADO,No,No,Sí,No,No,138,5.7,Obesidad,Adherente,Adecuado
+DM2-067,53,Femenino,Secundaria,Con pareja,6,25.7,Activo,ADO,No,No,Sí,Sí,No,242,8.7,Sobrepeso,No adherente,Inadecuado
+DM2-068,63,Masculino,Secundaria,Con pareja,11,31.5,Inactivo,Insulina,Sí,No,Sí,No,Sí,302,11.5,Obesidad,No adherente,Inadecuado
+DM2-069,47,Masculino,Superior,Sin pareja,4,18.5,Inactivo,ADO,No,Sí,No,No,Sí,161,7.6,Normal,No adherente,Inadecuado
+DM2-070,62,Femenino,Secundaria,Con pareja,7,24.3,Inactivo,ADO + insulina,Sí,No,Sí,No,No,167,8.6,Normal,Adherente,Inadecuado
+DM2-071,41,Femenino,Superior,Sin pareja,7,31.1,Activo,ADO + insulina,Sí,No,Sí,No,No,70,5.6,Obesidad,Adherente,Adecuado
+DM2-072,52,Femenino,Primaria,Con pareja,1,21.0,Activo,ADO + insulina,No,No,Sí,No,Sí,236,10.3,Normal,No adherente,Inadecuado
+DM2-073,85,Femenino,Secundaria,Con pareja,5,29.6,Inactivo,ADO,Sí,Sí,Sí,Sí,Sí,183,7.9,Sobrepeso,No adherente,Inadecuado
+DM2-074,54,Masculino,Secundaria,Con pareja,1,29.0,Inactivo,ADO,No,No,No,Sí,No,197,8.8,Sobrepeso,No adherente,Inadecuado
+DM2-075,72,Femenino,Superior,Sin pareja,9,26.2,Inactivo,ADO,No,No,No,Sí,No,217,7.7,Sobrepeso,No adherente,Inadecuado
+DM2-076,65,Masculino,Primaria,Con pareja,8,27.5,Activo,ADO,No,No,No,No,Sí,75,5.2,Sobrepeso,No adherente,Adecuado
+DM2-077,58,Femenino,Superior,Con pareja,9,32.0,Inactivo,ADO + insulina,Sí,Sí,Sí,No,No,201,9.1,Obesidad,No adherente,Inadecuado
+DM2-078,53,Femenino,Secundaria,Con pareja,9,28.5,Activo,ADO,No,No,Sí,No,No,87,6.4,Sobrepeso,Adherente,Adecuado
+DM2-079,74,Femenino,Superior,Con pareja,8,33.3,Activo,ADO,Sí,Sí,Sí,No,Sí,214,8.2,Obesidad,No adherente,Inadecuado
+DM2-080,58,Masculino,Secundaria,Con pareja,5,32.4,Inactivo,ADO,No,No,Sí,No,No,112,6.0,Obesidad,Adherente,Adecuado
+DM2-081,77,Femenino,Secundaria,Con pareja,6,35.9,Inactivo,ADO,No,No,Sí,No,No,70,5.2,Obesidad,Adherente,Adecuado
+DM2-082,52,Femenino,Superior,Sin pareja,5,26.8,Inactivo,ADO,Sí,Sí,Sí,Sí,No,165,7.5,Sobrepeso,No adherente,Inadecuado
+DM2-083,61,Femenino,Primaria,Con pareja,6,29.6,Activo,ADO,No,No,No,No,No,183,6.9,Sobrepeso,No adherente,Adecuado
+DM2-084,65,Femenino,Primaria,Con pareja,7,23.9,Inactivo,ADO,No,Sí,No,No,Sí,235,8.3,Normal,No adherente,Inadecuado
+DM2-085,64,Masculino,Secundaria,Con pareja,5,31.6,Inactivo,Insulina,No,No,Sí,No,Sí,157,7.3,Obesidad,No adherente,Inadecuado
+DM2-086,46,Femenino,Superior,Sin pareja,6,25.5,Inactivo,ADO,Sí,No,Sí,No,No,148,6.3,Sobrepeso,Adherente,Adecuado
+DM2-087,53,Masculino,Superior,Sin pareja,2,31.6,Inactivo,ADO,Sí,No,Sí,No,Sí,151,7.2,Obesidad,No adherente,Inadecuado
+DM2-088,58,Masculino,Secundaria,Sin pareja,3,27.5,Inactivo,ADO,Sí,No,No,No,Sí,138,6.6,Sobrepeso,No adherente,Adecuado
+DM2-089,51,Masculino,Secundaria,Con pareja,8,28.0,Inactivo,ADO + insulina,No,No,Sí,No,No,171,8.0,Sobrepeso,Adherente,Inadecuado
+DM2-090,67,Femenino,Secundaria,Con pareja,6,29.8,Activo,ADO,No,No,No,Sí,Sí,174,6.5,Sobrepeso,No adherente,Adecuado
+DM2-091,66,Masculino,Primaria,Con pareja,16,25.4,Activo,ADO + insulina,No,No,Sí,No,No,124,6.5,Sobrepeso,Adherente,Adecuado
+DM2-092,38,Femenino,Superior,Con pareja,9,25.7,Inactivo,ADO + insulina,Sí,Sí,Sí,No,No,124,7.5,Sobrepeso,No adherente,Inadecuado
+DM2-093,40,Masculino,Superior,Sin pareja,6,25.9,Activo,ADO,No,No,Sí,No,No,98,5.9,Sobrepeso,Adherente,Adecuado
+DM2-094,46,Femenino,Secundaria,Con pareja,6,26.3,Inactivo,ADO,No,No,Sí,No,No,184,8.5,Sobrepeso,Adherente,Inadecuado
+DM2-095,61,Femenino,Primaria,Con pareja,2,31.6,Activo,ADO,No,No,Sí,No,No,135,6.2,Obesidad,Adherente,Adecuado
+DM2-096,82,Femenino,Secundaria,Con pareja,25,27.0,Activo,ADO + insulina,Sí,No,Sí,No,No,130,6.6,Sobrepeso,Adherente,Adecuado
+DM2-097,56,Masculino,Superior,Con pareja,12,26.1,Inactivo,Insulina,Sí,Sí,Sí,Sí,Sí,201,8.5,Sobrepeso,No adherente,Inadecuado
+DM2-098,63,Femenino,Secundaria,Sin pareja,1,32.5,Inactivo,ADO,No,No,Sí,No,No,179,7.7,Obesidad,Adherente,Inadecuado
+DM2-099,48,Masculino,Superior,Sin pareja,7,31.9,Activo,ADO,Sí,No,Sí,No,No,134,6.6,Obesidad,Adherente,Adecuado
+DM2-100,48,Femenino,Superior,Sin pareja,6,28.0,Inactivo,ADO + insulina,Sí,No,Sí,No,No,192,7.8,Sobrepeso,Adherente,Inadecuado
+DM2-101,38,Masculino,Secundaria,Sin pareja,8,40.1,Inactivo,ADO,No,Sí,Sí,No,No,180,8.6,Obesidad,No adherente,Inadecuado
+DM2-102,60,Femenino,Secundaria,Sin pareja,14,23.9,Inactivo,ADO + insulina,Sí,No,No,Sí,Sí,201,9.4,Normal,No adherente,Inadecuado
+DM2-103,70,Femenino,Primaria,Sin pareja,8,36.1,Inactivo,ADO + insulina,No,No,No,Sí,No,218,8.5,Obesidad,No adherente,Inadecuado
+DM2-104,56,Masculino,Secundaria,Sin pareja,4,29.9,Activo,ADO + insulina,Sí,Sí,Sí,No,No,127,6.0,Sobrepeso,No adherente,Adecuado
+DM2-105,75,Femenino,Superior,Sin pareja,13,33.3,Inactivo,ADO,Sí,Sí,Sí,Sí,Sí,111,7.7,Obesidad,No adherente,Inadecuado
+DM2-106,62,Femenino,Secundaria,Sin pareja,15,27.3,Inactivo,ADO,Sí,No,No,Sí,Sí,150,7.2,Sobrepeso,No adherente,Inadecuado
+DM2-107,60,Femenino,Primaria,Con pareja,16,34.1,Activo,ADO + insulina,No,No,No,Sí,Sí,235,9.4,Obesidad,No adherente,Inadecuado
+DM2-108,66,Femenino,Primaria,Con pareja,6,24.2,Inactivo,ADO + insulina,No,No,Sí,Sí,No,255,9.4,Normal,No adherente,Inadecuado
+DM2-109,65,Femenino,Primaria,Con pareja,3,32.4,Inactivo,ADO + insulina,No,No,Sí,No,No,163,6.8,Obesidad,Adherente,Adecuado
+DM2-110,73,Femenino,Secundaria,Sin pareja,2,29.9,Inactivo,Insulina,No,Sí,Sí,No,No,201,8.4,Sobrepeso,No adherente,Inadecuado
+DM2-111,51,Femenino,Superior,Con pareja,4,32.9,Activo,ADO,No,No,Sí,No,No,174,6.9,Obesidad,Adherente,Adecuado
+DM2-112,35,Masculino,Secundaria,Sin pareja,9,26.5,Activo,ADO + insulina,No,No,Sí,No,No,168,6.7,Sobrepeso,Adherente,Adecuado
+DM2-113,61,Masculino,Superior,Con pareja,7,30.7,Activo,Insulina,No,No,No,Sí,Sí,254,9.6,Obesidad,No adherente,Inadecuado
+DM2-114,53,Femenino,Primaria,Sin pareja,9,25.1,Inactivo,ADO,Sí,No,Sí,No,No,115,6.5,Sobrepeso,Adherente,Adecuado
+DM2-115,60,Masculino,Superior,Con pareja,2,27.1,Activo,ADO,No,Sí,Sí,Sí,No,129,6.2,Sobrepeso,No adherente,Adecuado
+DM2-116,78,Femenino,Superior,Con pareja,2,27.6,Activo,ADO,No,No,Sí,No,No,70,5.2,Sobrepeso,Adherente,Adecuado
+DM2-117,48,Masculino,Secundaria,Sin pareja,1,25.9,Activo,ADO,No,No,Sí,No,No,186,7.3,Sobrepeso,Adherente,Inadecuado
+DM2-118,68,Femenino,Secundaria,Con pareja,5,26.5,Inactivo,Insulina,Sí,No,Sí,No,No,111,6.0,Sobrepeso,Adherente,Adecuado
+DM2-119,70,Masculino,Superior,Con pareja,11,23.1,Inactivo,ADO,No,No,Sí,No,No,94,5.7,Normal,Adherente,Adecuado
+DM2-120,65,Masculino,Primaria,Con pareja,3,28.2,Inactivo,ADO,No,No,Sí,No,No,211,7.6,Sobrepeso,Adherente,Inadecuado
+DM2-121,72,Femenino,Superior,Con pareja,8,35.4,Activo,ADO + insulina,No,No,Sí,No,No,136,7.2,Obesidad,Adherente,Inadecuado
+DM2-122,55,Masculino,Superior,Sin pareja,2,41.8,Inactivo,ADO,Sí,No,Sí,No,No,134,6.6,Obesidad,Adherente,Adecuado
+DM2-123,53,Masculino,Superior,Con pareja,10,24.9,Inactivo,ADO + insulina,No,No,Sí,Sí,No,162,7.3,Normal,No adherente,Inadecuado
+DM2-124,71,Masculino,Superior,Sin pareja,4,25.3,Inactivo,ADO + insulina,Sí,No,Sí,No,No,153,7.1,Sobrepeso,Adherente,Inadecuado
+DM2-125,68,Femenino,Secundaria,Con pareja,35,30.3,Inactivo,Insulina,No,No,Sí,No,No,187,7.3,Obesidad,Adherente,Inadecuado
+DM2-126,75,Femenino,Secundaria,Con pareja,9,31.0,Inactivo,ADO + insulina,Sí,No,No,Sí,Sí,207,8.4,Obesidad,No adherente,Inadecuado
+DM2-127,62,Femenino,Secundaria,Sin pareja,3,22.8,Inactivo,ADO + insulina,Sí,Sí,Sí,No,No,166,8.2,Normal,No adherente,Inadecuado
+DM2-128,78,Femenino,Secundaria,Sin pareja,25,18.5,Activo,ADO,No,Sí,Sí,Sí,Sí,185,7.5,Normal,No adherente,Inadecuado
+DM2-129,57,Femenino,Superior,Con pareja,4,29.9,Inactivo,ADO,No,No,Sí,No,No,142,6.8,Sobrepeso,Adherente,Adecuado
+DM2-130,48,Masculino,Primaria,Sin pareja,4,34.9,Activo,ADO,No,No,Sí,No,No,150,7.3,Obesidad,Adherente,Inadecuado
+DM2-131,38,Femenino,Primaria,Con pareja,2,35.3,Inactivo,ADO,No,No,Sí,No,No,115,5.2,Obesidad,Adherente,Adecuado
+DM2-132,48,Masculino,Superior,Con pareja,12,28.7,Inactivo,ADO,Sí,Sí,No,No,No,152,6.6,Sobrepeso,No adherente,Adecuado
+DM2-133,69,Femenino,Superior,Con pareja,3,35.1,Inactivo,ADO,No,No,Sí,No,No,165,7.3,Obesidad,Adherente,Inadecuado
+DM2-134,44,Masculino,Primaria,Con pareja,13,28.0,Activo,ADO + insulina,No,Sí,Sí,Sí,Sí,164,8.0,Sobrepeso,No adherente,Inadecuado
+DM2-135,55,Femenino,Superior,Con pareja,6,22.3,Inactivo,ADO,Sí,No,Sí,No,No,175,7.7,Normal,Adherente,Inadecuado
+DM2-136,83,Masculino,Superior,Sin pareja,9,28.1,Activo,ADO,Sí,Sí,Sí,Sí,No,179,8.8,Sobrepeso,No adherente,Inadecuado
+DM2-137,69,Masculino,Superior,Con pareja,8,33.5,Activo,Insulina,Sí,No,Sí,No,Sí,239,9.4,Obesidad,No adherente,Inadecuado
+DM2-138,80,Masculino,Secundaria,Sin pareja,3,29.4,Activo,ADO,No,Sí,Sí,Sí,No,170,7.8,Sobrepeso,No adherente,Inadecuado
+DM2-139,49,Femenino,Secundaria,Con pareja,6,26.2,Inactivo,ADO,No,Sí,Sí,Sí,No,171,7.7,Sobrepeso,No adherente,Inadecuado
+DM2-140,33,Femenino,Primaria,Sin pareja,6,29.0,Activo,ADO,No,No,Sí,Sí,No,214,8.6,Sobrepeso,No adherente,Inadecuado
+DM2-141,77,Masculino,Secundaria,Con pareja,8,30.3,Inactivo,ADO,Sí,No,Sí,No,No,120,6.0,Obesidad,Adherente,Adecuado
+DM2-142,44,Femenino,Secundaria,Sin pareja,7,29.4,Activo,ADO,No,No,Sí,No,No,149,6.5,Sobrepeso,Adherente,Adecuado
+DM2-143,61,Femenino,Primaria,Con pareja,4,30.2,Inactivo,Insulina,No,Sí,Sí,No,No,169,8.1,Obesidad,No adherente,Inadecuado
+DM2-144,62,Femenino,Primaria,Con pareja,8,30.5,Inactivo,ADO,No,Sí,Sí,No,Sí,174,7.5,Obesidad,No adherente,Inadecuado
+DM2-145,50,Femenino,Primaria,Sin pareja,1,33.7,Inactivo,Insulina,No,No,Sí,No,Sí,188,7.5,Obesidad,No adherente,Inadecuado
+DM2-146,77,Femenino,Secundaria,Sin pareja,9,29.4,Activo,ADO,No,No,Sí,No,No,102,6.6,Sobrepeso,Adherente,Adecuado
+DM2-147,77,Masculino,Superior,Sin pareja,5,28.1,Activo,ADO + insulina,No,No,Sí,No,Sí,100,5.5,Sobrepeso,No adherente,Adecuado
+DM2-148,66,Masculino,Secundaria,Con pareja,7,30.4,Inactivo,ADO + insulina,Sí,Sí,Sí,Sí,Sí,124,5.9,Obesidad,No adherente,Adecuado
+DM2-149,60,Femenino,Secundaria,Con pareja,21,31.5,Inactivo,Insulina,No,No,Sí,Sí,Sí,241,10.2,Obesidad,No adherente,Inadecuado
+DM2-150,62,Femenino,Superior,Con pareja,6,20.8,Inactivo,ADO + insulina,No,No,No,No,No,209,8.6,Normal,No adherente,Inadecuado
+DM2-151,48,Femenino,Superior,Con pareja,14,34.0,Activo,ADO,No,No,No,No,No,227,8.7,Obesidad,No adherente,Inadecuado
+DM2-152,57,Femenino,Secundaria,Con pareja,10,36.6,Inactivo,ADO,No,Sí,Sí,Sí,Sí,181,7.9,Obesidad,No adherente,Inadecuado
+DM2-153,59,Masculino,Secundaria,Sin pareja,7,28.9,Inactivo,ADO + insulina,No,No,Sí,No,No,189,7.9,Sobrepeso,Adherente,Inadecuado
+DM2-154,51,Masculino,Superior,Con pareja,3,31.6,Inactivo,ADO,No,No,Sí,No,No,142,6.3,Obesidad,Adherente,Adecuado
+DM2-155,69,Masculino,Primaria,Con pareja,5,25.4,Activo,ADO,No,No,Sí,No,No,129,5.4,Sobrepeso,Adherente,Adecuado
+DM2-156,44,Femenino,Secundaria,Con pareja,16,31.9,Inactivo,Insulina,No,No,Sí,No,No,161,6.7,Obesidad,Adherente,Adecuado
+DM2-157,55,Femenino,Superior,Con pareja,2,24.9,Inactivo,ADO,No,Sí,No,No,No,255,9.4,Normal,No adherente,Inadecuado
+DM2-158,35,Masculino,Secundaria,Con pareja,2,29.6,Inactivo,ADO,No,No,Sí,No,No,134,5.5,Sobrepeso,Adherente,Adecuado
+DM2-159,65,Femenino,Secundaria,Con pareja,7,31.4,Activo,ADO,Sí,No,Sí,No,No,169,8.0,Obesidad,Adherente,Inadecuado
+DM2-160,68,Femenino,Superior,Con pareja,11,25.2,Inactivo,ADO,No,Sí,No,No,No,133,6.1,Sobrepeso,No adherente,Adecuado
+DM2-161,67,Masculino,Superior,Sin pareja,12,23.7,Activo,ADO + insulina,No,No,Sí,No,No,137,5.7,Normal,Adherente,Adecuado
+DM2-162,88,Femenino,Secundaria,Sin pareja,9,27.2,Activo,ADO + insulina,No,No,No,No,No,211,8.9,Sobrepeso,No adherente,Inadecuado
+DM2-163,70,Femenino,Secundaria,Con pareja,3,26.2,Activo,ADO,Sí,No,Sí,No,Sí,102,7.3,Sobrepeso,No adherente,Inadecuado
+DM2-164,50,Femenino,Secundaria,Con pareja,7,27.3,Activo,ADO,No,No,Sí,No,No,187,6.8,Sobrepeso,Adherente,Adecuado
+DM2-165,88,Masculino,Secundaria,Sin pareja,8,23.7,Activo,ADO,No,No,Sí,No,No,111,5.2,Normal,Adherente,Adecuado
+DM2-166,50,Femenino,Primaria,Con pareja,16,33.8,Inactivo,ADO,No,Sí,Sí,No,No,232,9.5,Obesidad,No adherente,Inadecuado
+DM2-167,69,Masculino,Superior,Con pareja,9,27.5,Inactivo,ADO,Sí,No,Sí,No,No,118,5.5,Sobrepeso,Adherente,Adecuado
+DM2-168,68,Femenino,Secundaria,Con pareja,7,30.8,Inactivo,ADO,No,Sí,No,No,Sí,162,7.9,Obesidad,No adherente,Inadecuado
+DM2-169,50,Femenino,Primaria,Sin pareja,1,21.3,Inactivo,ADO + insulina,No,Sí,Sí,No,No,160,7.2,Normal,No adherente,Inadecuado
+DM2-170,75,Femenino,Primaria,Sin pareja,14,26.1,Activo,ADO + insulina,Sí,No,Sí,No,Sí,221,9.6,Sobrepeso,No adherente,Inadecuado
+DM2-171,64,Masculino,Secundaria,Con pareja,11,36.1,Inactivo,ADO,No,Sí,No,Sí,No,179,8.5,Obesidad,No adherente,Inadecuado
+DM2-172,66,Femenino,Secundaria,Con pareja,1,24.7,Activo,ADO,Sí,No,Sí,No,No,163,7.2,Normal,Adherente,Inadecuado
+DM2-173,53,Masculino,Secundaria,Sin pareja,4,30.1,Inactivo,ADO,Sí,Sí,Sí,Sí,Sí,180,7.6,Obesidad,No adherente,Inadecuado
+DM2-174,74,Masculino,Secundaria,Con pareja,5,38.4,Activo,ADO,Sí,Sí,Sí,No,Sí,155,6.2,Obesidad,No adherente,Adecuado
+DM2-175,51,Masculino,Primaria,Con pareja,3,28.8,Activo,ADO,No,No,Sí,No,No,108,5.2,Sobrepeso,Adherente,Adecuado
+DM2-176,40,Femenino,Superior,Sin pareja,1,35.7,Inactivo,ADO,No,No,Sí,No,No,151,7.0,Obesidad,Adherente,Inadecuado
+DM2-177,76,Femenino,Primaria,Sin pareja,17,24.6,Inactivo,ADO,No,No,No,No,No,230,9.2,Normal,No adherente,Inadecuado
+DM2-178,55,Masculino,Superior,Con pareja,6,26.6,Activo,ADO,No,No,Sí,No,No,174,6.9,Sobrepeso,Adherente,Adecuado
+DM2-179,60,Femenino,Primaria,Con pareja,28,28.5,Inactivo,ADO + insulina,Sí,No,Sí,No,No,193,7.6,Sobrepeso,Adherente,Inadecuado
+DM2-180,81,Femenino,Secundaria,Con pareja,17,26.3,Activo,ADO + insulina,No,No,Sí,No,No,135,6.5,Sobrepeso,Adherente,Adecuado
+DM2-181,73,Masculino,Superior,Sin pareja,3,30.3,Inactivo,ADO,Sí,No,Sí,No,No,127,6.0,Obesidad,Adherente,Adecuado
+DM2-182,67,Masculino,Secundaria,Con pareja,5,20.6,Inactivo,Insulina,Sí,No,Sí,No,No,142,6.8,Normal,Adherente,Adecuado
+DM2-183,72,Femenino,Secundaria,Con pareja,7,23.9,Activo,ADO,Sí,No,No,No,Sí,218,7.6,Normal,No adherente,Inadecuado
+DM2-184,52,Femenino,Primaria,Sin pareja,9,34.8,Inactivo,Insulina,No,No,Sí,No,No,205,8.0,Obesidad,Adherente,Inadecuado
+DM2-185,68,Masculino,Superior,Sin pareja,11,29.3,Activo,ADO,No,No,Sí,No,No,181,7.0,Sobrepeso,Adherente,Inadecuado
+DM2-186,72,Femenino,Secundaria,Sin pareja,7,31.0,Inactivo,ADO,No,No,Sí,No,No,139,7.2,Obesidad,Adherente,Inadecuado
+DM2-187,68,Masculino,Superior,Con pareja,5,36.5,Activo,ADO,Sí,No,Sí,No,No,111,5.2,Obesidad,Adherente,Adecuado
+DM2-188,58,Femenino,Superior,Con pareja,7,20.7,Inactivo,ADO + insulina,No,No,Sí,No,No,197,7.4,Normal,Adherente,Inadecuado
+DM2-189,30,Femenino,Superior,Con pareja,2,18.5,Inactivo,ADO + insulina,No,No,Sí,No,No,95,5.9,Normal,Adherente,Adecuado
+DM2-190,66,Femenino,Superior,Sin pareja,5,36.9,Activo,ADO,Sí,No,No,No,No,155,7.1,Obesidad,No adherente,Inadecuado
+DM2-191,61,Femenino,Superior,Con pareja,2,22.4,Activo,ADO,No,Sí,No,No,No,124,7.4,Normal,No adherente,Inadecuado
+DM2-192,56,Masculino,Secundaria,Sin pareja,6,29.1,Activo,ADO,No,No,Sí,No,No,175,5.4,Sobrepeso,Adherente,Adecuado
+DM2-193,69,Femenino,Secundaria,Sin pareja,7,21.3,Inactivo,ADO,No,No,No,Sí,No,125,5.8,Normal,No adherente,Adecuado
+DM2-194,63,Femenino,Secundaria,Sin pareja,3,18.5,Inactivo,Insulina,No,No,Sí,No,No,155,7.4,Normal,Adherente,Inadecuado
+DM2-195,62,Femenino,Secundaria,Con pareja,11,28.4,Inactivo,ADO,No,Sí,No,No,No,194,7.7,Sobrepeso,No adherente,Inadecuado
+DM2-196,44,Masculino,Secundaria,Sin pareja,11,30.9,Inactivo,Insulina,No,Sí,No,Sí,No,229,9.9,Obesidad,No adherente,Inadecuado
+DM2-197,44,Femenino,Secundaria,Sin pareja,2,24.9,Inactivo,ADO,No,No,Sí,No,No,134,5.8,Normal,Adherente,Adecuado
+DM2-198,64,Masculino,Primaria,Sin pareja,12,18.5,Inactivo,ADO + insulina,No,Sí,No,Sí,No,242,10.4,Normal,No adherente,Inadecuado
+DM2-199,61,Femenino,Primaria,Con pareja,12,30.1,Activo,ADO,Sí,Sí,No,Sí,No,223,8.5,Obesidad,No adherente,Inadecuado
+DM2-200,62,Masculino,Secundaria,Con pareja,4,37.4,Inactivo,ADO,No,No,No,Sí,No,112,6.0,Obesidad,No adherente,Adecuado
+DM2-201,62,Masculino,Primaria,Sin pareja,13,20.7,Inactivo,ADO,No,No,Sí,No,No,141,6.4,Normal,Adherente,Adecuado
+DM2-202,65,Masculino,Secundaria,Con pareja,8,32.2,Inactivo,ADO,No,No,Sí,No,No,124,6.7,Obesidad,Adherente,Adecuado
+DM2-203,60,Femenino,Superior,Con pareja,24,30.0,Activo,ADO,No,No,Sí,Sí,No,187,8.0,Obesidad,No adherente,Inadecuado
+DM2-204,62,Masculino,Primaria,Con pareja,2,20.2,Activo,ADO,No,No,No,No,Sí,126,6.1,Normal,No adherente,Adecuado
+DM2-205,63,Femenino,Superior,Sin pareja,10,33.3,Inactivo,ADO,No,No,Sí,No,No,76,5.2,Obesidad,Adherente,Adecuado
+DM2-206,70,Femenino,Secundaria,Con pareja,5,29.5,Activo,ADO,Sí,No,Sí,No,No,151,5.5,Sobrepeso,Adherente,Adecuado
+DM2-207,54,Femenino,Secundaria,Sin pareja,5,28.0,Inactivo,Insulina,No,No,Sí,No,No,150,7.0,Sobrepeso,Adherente,Inadecuado
+DM2-208,69,Femenino,Primaria,Con pareja,15,34.6,Inactivo,ADO,No,No,Sí,No,No,178,7.8,Obesidad,Adherente,Inadecuado
+DM2-209,67,Femenino,Secundaria,Sin pareja,9,28.8,Inactivo,ADO,No,No,Sí,No,Sí,192,7.6,Sobrepeso,No adherente,Inadecuado
+DM2-210,61,Masculino,Secundaria,Con pareja,7,34.6,Activo,Insulina,No,Sí,Sí,No,No,125,6.7,Obesidad,No adherente,Adecuado
+DM2-211,55,Femenino,Superior,Sin pareja,6,40.7,Inactivo,ADO + insulina,No,No,Sí,No,Sí,197,9.3,Obesidad,No adherente,Inadecuado
+DM2-212,64,Femenino,Primaria,Con pareja,4,29.7,Inactivo,ADO + insulina,No,No,Sí,No,No,132,6.7,Sobrepeso,Adherente,Adecuado
+DM2-213,70,Masculino,Secundaria,Sin pareja,2,30.7,Inactivo,ADO,No,No,No,Sí,No,218,8.4,Obesidad,No adherente,Inadecuado
+DM2-214,48,Femenino,Superior,Con pareja,3,26.1,Activo,ADO,No,No,Sí,No,No,93,5.6,Sobrepeso,Adherente,Adecuado
+DM2-215,61,Masculino,Secundaria,Sin pareja,2,35.8,Inactivo,Insulina,No,No,Sí,No,No,203,6.7,Obesidad,Adherente,Adecuado
+DM2-216,61,Femenino,Primaria,Con pareja,4,23.1,Inactivo,ADO,No,No,Sí,Sí,Sí,177,7.6,Normal,No adherente,Inadecuado
+DM2-217,53,Masculino,Superior,Con pareja,13,26.4,Activo,ADO + insulina,No,No,Sí,No,No,192,8.0,Sobrepeso,Adherente,Inadecuado
+DM2-218,53,Masculino,Primaria,Sin pareja,8,28.5,Activo,Insulina,Sí,No,Sí,No,No,177,7.4,Sobrepeso,Adherente,Inadecuado
+DM2-219,43,Masculino,Primaria,Con pareja,9,28.0,Activo,ADO,No,No,Sí,Sí,No,110,5.9,Sobrepeso,No adherente,Adecuado
+DM2-220,48,Masculino,Primaria,Con pareja,3,25.5,Activo,ADO,No,No,No,Sí,No,189,8.2,Sobrepeso,No adherente,Inadecuado
+DM2-221,43,Masculino,Superior,Con pareja,13,32.8,Activo,ADO,No,Sí,Sí,Sí,Sí,139,6.9,Obesidad,No adherente,Adecuado
+DM2-222,53,Femenino,Superior,Con pareja,5,27.4,Activo,ADO,Sí,Sí,No,No,Sí,107,5.4,Sobrepeso,No adherente,Adecuado
+DM2-223,54,Femenino,Superior,Sin pareja,6,18.9,Inactivo,ADO,No,No,No,No,No,110,5.6,Normal,No adherente,Adecuado
+DM2-224,54,Femenino,Superior,Sin pareja,2,34.1,Inactivo,ADO,No,No,No,No,No,247,9.1,Obesidad,No adherente,Inadecuado
+DM2-225,64,Masculino,Superior,Con pareja,10,36.8,Inactivo,ADO,Sí,Sí,Sí,Sí,Sí,237,9.7,Obesidad,No adherente,Inadecuado
+DM2-226,58,Femenino,Superior,Sin pareja,1,26.2,Inactivo,ADO + insulina,No,Sí,No,No,Sí,164,7.3,Sobrepeso,No adherente,Inadecuado
+DM2-227,52,Masculino,Secundaria,Con pareja,3,35.0,Inactivo,ADO,Sí,No,No,No,No,163,7.4,Obesidad,No adherente,Inadecuado
+DM2-228,52,Femenino,Secundaria,Con pareja,3,26.3,Activo,ADO,No,No,Sí,No,No,113,6.1,Sobrepeso,Adherente,Adecuado
+DM2-229,48,Femenino,Superior,Con pareja,12,24.2,Activo,ADO + insulina,Sí,No,Sí,No,No,98,5.7,Normal,Adherente,Adecuado
+DM2-230,58,Femenino,Secundaria,Con pareja,11,24.6,Activo,ADO,No,Sí,Sí,Sí,Sí,165,7.5,Normal,No adherente,Inadecuado
+DM2-231,58,Femenino,Primaria,Sin pareja,4,36.3,Activo,ADO + insulina,No,Sí,Sí,No,No,228,8.6,Obesidad,No adherente,Inadecuado
+DM2-232,78,Femenino,Superior,Con pareja,11,35.1,Activo,ADO,No,No,Sí,No,No,134,5.9,Obesidad,Adherente,Adecuado
+DM2-233,77,Femenino,Primaria,Sin pareja,5,32.0,Inactivo,ADO,No,Sí,No,Sí,No,167,7.9,Obesidad,No adherente,Inadecuado
+DM2-234,76,Masculino,Secundaria,Sin pareja,3,24.1,Inactivo,ADO,No,No,No,No,No,126,6.6,Normal,No adherente,Adecuado
+DM2-235,83,Femenino,Superior,Con pareja,7,32.5,Inactivo,ADO,No,No,Sí,No,No,171,7.8,Obesidad,Adherente,Inadecuado
+DM2-236,47,Femenino,Secundaria,Con pareja,5,23.8,Inactivo,ADO + insulina,Sí,Sí,Sí,Sí,Sí,177,7.0,Normal,No adherente,Inadecuado
+DM2-237,67,Masculino,Secundaria,Con pareja,4,31.7,Activo,ADO,Sí,Sí,Sí,No,No,160,6.4,Obesidad,No adherente,Adecuado
+DM2-238,68,Femenino,Secundaria,Sin pareja,1,26.3,Inactivo,ADO + insulina,No,No,Sí,No,No,184,8.3,Sobrepeso,Adherente,Inadecuado
+DM2-239,65,Femenino,Primaria,Sin pareja,5,26.2,Inactivo,ADO + insulina,No,No,Sí,No,Sí,173,8.1,Sobrepeso,No adherente,Inadecuado
+DM2-240,83,Masculino,Secundaria,Sin pareja,6,26.4,Inactivo,Insulina,Sí,No,Sí,No,No,243,9.7,Sobrepeso,Adherente,Inadecuado
+DM2-241,88,Femenino,Secundaria,Con pareja,2,19.3,Inactivo,ADO,Sí,No,Sí,No,Sí,164,7.9,Normal,No adherente,Inadecuado
+DM2-242,71,Masculino,Secundaria,Con pareja,11,20.7,Inactivo,ADO,No,No,No,No,No,201,8.8,Normal,No adherente,Inadecuado
+DM2-243,67,Femenino,Superior,Sin pareja,5,28.1,Activo,ADO,Sí,No,Sí,No,No,178,6.6,Sobrepeso,Adherente,Adecuado
+DM2-244,48,Femenino,Superior,Con pareja,19,23.9,Inactivo,ADO,No,No,Sí,No,No,124,6.4,Normal,Adherente,Adecuado
+DM2-245,48,Masculino,Secundaria,Sin pareja,2,32.6,Inactivo,ADO,No,No,Sí,No,No,183,7.9,Obesidad,Adherente,Inadecuado
+DM2-246,68,Masculino,Secundaria,Con pareja,8,34.2,Activo,ADO,No,No,Sí,No,No,103,5.2,Obesidad,Adherente,Adecuado
+DM2-247,59,Masculino,Superior,Con pareja,9,21.6,Inactivo,ADO,Sí,No,Sí,No,No,123,5.2,Normal,Adherente,Adecuado
+DM2-248,45,Masculino,Secundaria,Sin pareja,6,21.9,Activo,ADO,Sí,No,Sí,Sí,No,177,7.6,Normal,No adherente,Inadecuado
+DM2-249,59,Femenino,Primaria,Sin pareja,6,28.0,Activo,ADO + insulina,Sí,No,No,No,No,181,9.0,Sobrepeso,No adherente,Inadecuado
+DM2-250,64,Masculino,Superior,Con pareja,18,37.7,Inactivo,ADO,No,No,Sí,No,No,186,8.9,Obesidad,Adherente,Inadecuado
+DM2-251,70,Masculino,Superior,Con pareja,7,25.2,Activo,ADO,Sí,Sí,Sí,No,No,175,7.3,Sobrepeso,No adherente,Inadecuado
+DM2-252,59,Masculino,Superior,Con pareja,2,31.1,Inactivo,ADO,No,Sí,Sí,Sí,No,171,7.6,Obesidad,No adherente,Inadecuado
+DM2-253,57,Femenino,Primaria,Sin pareja,6,21.2,Activo,ADO + insulina,No,Sí,Sí,Sí,No,164,7.7,Normal,No adherente,Inadecuado
+DM2-254,60,Masculino,Secundaria,Sin pareja,9,24.6,Inactivo,ADO,Sí,No,No,Sí,No,163,8.3,Normal,No adherente,Inadecuado
+DM2-255,62,Masculino,Primaria,Con pareja,1,31.0,Inactivo,ADO + insulina,No,No,Sí,No,No,206,8.6,Obesidad,Adherente,Inadecuado
+DM2-256,47,Masculino,Secundaria,Con pareja,3,27.6,Activo,ADO + insulina,No,No,No,Sí,Sí,162,7.6,Sobrepeso,No adherente,Inadecuado
+DM2-257,69,Femenino,Secundaria,Sin pareja,8,31.0,Inactivo,ADO,Sí,No,Sí,No,No,181,7.4,Obesidad,Adherente,Inadecuado
+DM2-258,84,Masculino,Primaria,Con pareja,4,29.3,Inactivo,ADO,Sí,No,Sí,Sí,No,207,8.6,Sobrepeso,No adherente,Inadecuado
+DM2-259,69,Masculino,Superior,Con pareja,7,28.6,Inactivo,ADO,No,Sí,Sí,Sí,Sí,181,8.6,Sobrepeso,No adherente,Inadecuado
+DM2-260,44,Femenino,Secundaria,Con pareja,3,28.5,Inactivo,ADO,No,No,Sí,No,No,153,7.9,Sobrepeso,Adherente,Inadecuado

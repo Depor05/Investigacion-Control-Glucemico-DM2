@@ -1,0 +1,652 @@
+{
+  "n": 260,
+  "prevalencia": {
+    "n": 165,
+    "N": 260,
+    "p": 63.46153846153846,
+    "li": 57.45182446910847,
+    "ls": 69.07925987859194
+  },
+  "descriptivos": [
+    {
+      "Variable": "Edad (años)",
+      "n": 260,
+      "Media": 60.85,
+      "DE": 11.48,
+      "Mediana": 61.0,
+      "P25": 53.0,
+      "P75": 68.0,
+      "Mínimo": 30.0,
+      "Máximo": 88.0,
+      "Shapiro-Wilk p": 0.4734
+    },
+    {
+      "Variable": "Tiempo de enfermedad (años)",
+      "n": 260,
+      "Media": 7.21,
+      "DE": 5.06,
+      "Mediana": 6.0,
+      "P25": 3.0,
+      "P75": 9.0,
+      "Mínimo": 1.0,
+      "Máximo": 35.0,
+      "Shapiro-Wilk p": 0.0
+    },
+    {
+      "Variable": "IMC (kg/m²)",
+      "n": 260,
+      "Media": 28.7,
+      "DE": 4.82,
+      "Mediana": 28.6,
+      "P25": 25.28,
+      "P75": 31.92,
+      "Mínimo": 18.5,
+      "Máximo": 42.9,
+      "Shapiro-Wilk p": 0.3046
+    },
+    {
+      "Variable": "Glucosa en ayunas (mg/dL)",
+      "n": 260,
+      "Media": 164.77,
+      "DE": 41.93,
+      "Mediana": 164.0,
+      "P25": 133.0,
+      "P75": 191.25,
+      "Mínimo": 70.0,
+      "Máximo": 302.0,
+      "Shapiro-Wilk p": 0.1374
+    },
+    {
+      "Variable": "HbA1c (%)",
+      "n": 260,
+      "Media": 7.38,
+      "DE": 1.25,
+      "Mediana": 7.4,
+      "P25": 6.5,
+      "P75": 8.2,
+      "Mínimo": 5.2,
+      "Máximo": 11.5,
+      "Shapiro-Wilk p": 0.0037
+    }
+  ],
+  "frecuencias": [
+    {
+      "Variable": "Sexo",
+      "Categoría": "Femenino",
+      "n": 150,
+      "%": 57.7
+    },
+    {
+      "Variable": "Sexo",
+      "Categoría": "Masculino",
+      "n": 110,
+      "%": 42.3
+    },
+    {
+      "Variable": "Grupo de edad",
+      "Categoría": "< 65 años",
+      "n": 160,
+      "%": 61.5
+    },
+    {
+      "Variable": "Grupo de edad",
+      "Categoría": ">= 65 años",
+      "n": 100,
+      "%": 38.5
+    },
+    {
+      "Variable": "Grado de instrucción",
+      "Categoría": "Primaria",
+      "n": 62,
+      "%": 23.8
+    },
+    {
+      "Variable": "Grado de instrucción",
+      "Categoría": "Secundaria",
+      "n": 115,
+      "%": 44.2
+    },
+    {
+      "Variable": "Grado de instrucción",
+      "Categoría": "Superior",
+      "n": 83,
+      "%": 31.9
+    },
+    {
+      "Variable": "Estado civil",
+      "Categoría": "Con pareja",
+      "n": 155,
+      "%": 59.6
+    },
+    {
+      "Variable": "Estado civil",
+      "Categoría": "Sin pareja",
+      "n": 105,
+      "%": 40.4
+    },
+    {
+      "Variable": "Tiempo de enfermedad",
+      "Categoría": "< 10 años",
+      "n": 196,
+      "%": 75.4
+    },
+    {
+      "Variable": "Tiempo de enfermedad",
+      "Categoría": ">= 10 años",
+      "n": 64,
+      "%": 24.6
+    },
+    {
+      "Variable": "Estado nutricional (IMC)",
+      "Categoría": "Normal",
+      "n": 59,
+      "%": 22.7
+    },
+    {
+      "Variable": "Estado nutricional (IMC)",
+      "Categoría": "Sobrepeso",
+      "n": 98,
+      "%": 37.7
+    },
+    {
+      "Variable": "Estado nutricional (IMC)",
+      "Categoría": "Obesidad",
+      "n": 103,
+      "%": 39.6
+    },
+    {
+      "Variable": "Actividad física",
+      "Categoría": "Activo",
+      "n": 97,
+      "%": 37.3
+    },
+    {
+      "Variable": "Actividad física",
+      "Categoría": "Inactivo",
+      "n": 163,
+      "%": 62.7
+    },
+    {
+      "Variable": "Tratamiento",
+      "Categoría": "ADO",
+      "n": 165,
+      "%": 63.5
+    },
+    {
+      "Variable": "Tratamiento",
+      "Categoría": "Insulina",
+      "n": 28,
+      "%": 10.8
+    },
+    {
+      "Variable": "Tratamiento",
+      "Categoría": "ADO + insulina",
+      "n": 67,
+      "%": 25.8
+    },
+    {
+      "Variable": "Hipertensión arterial",
+      "Categoría": "No",
+      "n": 183,
+      "%": 70.4
+    },
+    {
+      "Variable": "Hipertensión arterial",
+      "Categoría": "Sí",
+      "n": 77,
+      "%": 29.6
+    },
+    {
+      "Variable": "Adherencia (Morisky-Green)",
+      "Categoría": "Adherente",
+      "n": 122,
+      "%": 46.9
+    },
+    {
+      "Variable": "Adherencia (Morisky-Green)",
+      "Categoría": "No adherente",
+      "n": 138,
+      "%": 53.1
+    },
+    {
+      "Variable": "Control glucémico (HbA1c)",
+      "Categoría": "Adecuado",
+      "n": 95,
+      "%": 36.5
+    },
+    {
+      "Variable": "Control glucémico (HbA1c)",
+      "Categoría": "Inadecuado",
+      "n": 165,
+      "%": 63.5
+    }
+  ],
+  "bivariado_cat": [
+    {
+      "Variable": "Sexo",
+      "Categoría": "Femenino",
+      "Adecuado n": 48,
+      "Adecuado %": 32.0,
+      "Inadecuado n": 102,
+      "Inadecuado %": 68.0,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 3.15,
+      "gl": 1,
+      "p": 0.076
+    },
+    {
+      "Variable": "Sexo",
+      "Categoría": "Masculino",
+      "Adecuado n": 47,
+      "Adecuado %": 42.7,
+      "Inadecuado n": 63,
+      "Inadecuado %": 57.3,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 3.15,
+      "gl": 1,
+      "p": 0.076
+    },
+    {
+      "Variable": "Grupo de edad",
+      "Categoría": "< 65 años",
+      "Adecuado n": 57,
+      "Adecuado %": 35.6,
+      "Inadecuado n": 103,
+      "Inadecuado %": 64.4,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 0.15,
+      "gl": 1,
+      "p": 0.6988
+    },
+    {
+      "Variable": "Grupo de edad",
+      "Categoría": ">= 65 años",
+      "Adecuado n": 38,
+      "Adecuado %": 38.0,
+      "Inadecuado n": 62,
+      "Inadecuado %": 62.0,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 0.15,
+      "gl": 1,
+      "p": 0.6988
+    },
+    {
+      "Variable": "Grado de instrucción",
+      "Categoría": "Primaria",
+      "Adecuado n": 16,
+      "Adecuado %": 25.8,
+      "Inadecuado n": 46,
+      "Inadecuado %": 74.2,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 4.79,
+      "gl": 2,
+      "p": 0.0913
+    },
+    {
+      "Variable": "Grado de instrucción",
+      "Categoría": "Secundaria",
+      "Adecuado n": 43,
+      "Adecuado %": 37.4,
+      "Inadecuado n": 72,
+      "Inadecuado %": 62.6,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 4.79,
+      "gl": 2,
+      "p": 0.0913
+    },
+    {
+      "Variable": "Grado de instrucción",
+      "Categoría": "Superior",
+      "Adecuado n": 36,
+      "Adecuado %": 43.4,
+      "Inadecuado n": 47,
+      "Inadecuado %": 56.6,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 4.79,
+      "gl": 2,
+      "p": 0.0913
+    },
+    {
+      "Variable": "Estado civil",
+      "Categoría": "Con pareja",
+      "Adecuado n": 63,
+      "Adecuado %": 40.6,
+      "Inadecuado n": 92,
+      "Inadecuado %": 59.4,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 2.79,
+      "gl": 1,
+      "p": 0.0948
+    },
+    {
+      "Variable": "Estado civil",
+      "Categoría": "Sin pareja",
+      "Adecuado n": 32,
+      "Adecuado %": 30.5,
+      "Inadecuado n": 73,
+      "Inadecuado %": 69.5,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 2.79,
+      "gl": 1,
+      "p": 0.0948
+    },
+    {
+      "Variable": "Tiempo de enfermedad",
+      "Categoría": "< 10 años",
+      "Adecuado n": 75,
+      "Adecuado %": 38.3,
+      "Inadecuado n": 121,
+      "Inadecuado %": 61.7,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 1.02,
+      "gl": 1,
+      "p": 0.3116
+    },
+    {
+      "Variable": "Tiempo de enfermedad",
+      "Categoría": ">= 10 años",
+      "Adecuado n": 20,
+      "Adecuado %": 31.2,
+      "Inadecuado n": 44,
+      "Inadecuado %": 68.8,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 1.02,
+      "gl": 1,
+      "p": 0.3116
+    },
+    {
+      "Variable": "Estado nutricional (IMC)",
+      "Categoría": "Normal",
+      "Adecuado n": 20,
+      "Adecuado %": 33.9,
+      "Inadecuado n": 39,
+      "Inadecuado %": 66.1,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 3.78,
+      "gl": 2,
+      "p": 0.1508
+    },
+    {
+      "Variable": "Estado nutricional (IMC)",
+      "Categoría": "Sobrepeso",
+      "Adecuado n": 43,
+      "Adecuado %": 43.9,
+      "Inadecuado n": 55,
+      "Inadecuado %": 56.1,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 3.78,
+      "gl": 2,
+      "p": 0.1508
+    },
+    {
+      "Variable": "Estado nutricional (IMC)",
+      "Categoría": "Obesidad",
+      "Adecuado n": 32,
+      "Adecuado %": 31.1,
+      "Inadecuado n": 71,
+      "Inadecuado %": 68.9,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 3.78,
+      "gl": 2,
+      "p": 0.1508
+    },
+    {
+      "Variable": "Actividad física",
+      "Categoría": "Activo",
+      "Adecuado n": 50,
+      "Adecuado %": 51.5,
+      "Inadecuado n": 47,
+      "Inadecuado %": 48.5,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 15.03,
+      "gl": 1,
+      "p": 0.0001
+    },
+    {
+      "Variable": "Actividad física",
+      "Categoría": "Inactivo",
+      "Adecuado n": 45,
+      "Adecuado %": 27.6,
+      "Inadecuado n": 118,
+      "Inadecuado %": 72.4,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 15.03,
+      "gl": 1,
+      "p": 0.0001
+    },
+    {
+      "Variable": "Tratamiento",
+      "Categoría": "ADO",
+      "Adecuado n": 72,
+      "Adecuado %": 43.6,
+      "Inadecuado n": 93,
+      "Inadecuado %": 56.4,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 9.82,
+      "gl": 2,
+      "p": 0.0074
+    },
+    {
+      "Variable": "Tratamiento",
+      "Categoría": "Insulina",
+      "Adecuado n": 7,
+      "Adecuado %": 25.0,
+      "Inadecuado n": 21,
+      "Inadecuado %": 75.0,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 9.82,
+      "gl": 2,
+      "p": 0.0074
+    },
+    {
+      "Variable": "Tratamiento",
+      "Categoría": "ADO + insulina",
+      "Adecuado n": 16,
+      "Adecuado %": 23.9,
+      "Inadecuado n": 51,
+      "Inadecuado %": 76.1,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 9.82,
+      "gl": 2,
+      "p": 0.0074
+    },
+    {
+      "Variable": "Hipertensión arterial",
+      "Categoría": "No",
+      "Adecuado n": 69,
+      "Adecuado %": 37.7,
+      "Inadecuado n": 114,
+      "Inadecuado %": 62.3,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 0.36,
+      "gl": 1,
+      "p": 0.5471
+    },
+    {
+      "Variable": "Hipertensión arterial",
+      "Categoría": "Sí",
+      "Adecuado n": 26,
+      "Adecuado %": 33.8,
+      "Inadecuado n": 51,
+      "Inadecuado %": 66.2,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 0.36,
+      "gl": 1,
+      "p": 0.5471
+    },
+    {
+      "Variable": "Adherencia (Morisky-Green)",
+      "Categoría": "Adherente",
+      "Adecuado n": 67,
+      "Adecuado %": 54.9,
+      "Inadecuado n": 55,
+      "Inadecuado %": 45.1,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 33.49,
+      "gl": 1,
+      "p": 0.0
+    },
+    {
+      "Variable": "Adherencia (Morisky-Green)",
+      "Categoría": "No adherente",
+      "Adecuado n": 28,
+      "Adecuado %": 20.3,
+      "Inadecuado n": 110,
+      "Inadecuado %": 79.7,
+      "Prueba": "Chi cuadrado",
+      "Estadístico": 33.49,
+      "gl": 1,
+      "p": 0.0
+    }
+  ],
+  "bivariado_num": [
+    {
+      "Variable": "Edad (años)",
+      "Adecuado": "59.9 ± 11.7",
+      "Inadecuado": "61.4 ± 11.3",
+      "Prueba": "t de Student (Welch)",
+      "Estadístico": 1.02,
+      "p": 0.3072
+    },
+    {
+      "Variable": "Tiempo de enfermedad (años)",
+      "Adecuado": "6.0 (3.5–9.0)",
+      "Inadecuado": "6.0 (3.0–10.0)",
+      "Prueba": "U de Mann-Whitney",
+      "Estadístico": 8142.5,
+      "p": 0.6009
+    },
+    {
+      "Variable": "IMC (kg/m²)",
+      "Adecuado": "28.6 ± 4.8",
+      "Inadecuado": "28.8 ± 4.8",
+      "Prueba": "t de Student (Welch)",
+      "Estadístico": 0.21,
+      "p": 0.8345
+    }
+  ],
+  "rp": [
+    {
+      "Término": "No adherente (vs. adherente)",
+      "RP crudo": 1.77,
+      "IC95% inferior crudo": 1.43,
+      "IC95% superior crudo": 2.19,
+      "p crudo": 0.0,
+      "RP ajustado": 1.75,
+      "IC95% inferior ajustado": 1.43,
+      "IC95% superior ajustado": 2.15,
+      "p ajustado": 0.0
+    },
+    {
+      "Término": "Tiempo de enfermedad >= 10 años",
+      "RP crudo": 1.11,
+      "IC95% inferior crudo": 0.91,
+      "IC95% superior crudo": 1.36,
+      "p crudo": 0.288,
+      "RP ajustado": 1.1,
+      "IC95% inferior ajustado": 0.92,
+      "IC95% superior ajustado": 1.32,
+      "p ajustado": 0.305
+    },
+    {
+      "Término": "Inactividad física (vs. activo)",
+      "RP crudo": 1.49,
+      "IC95% inferior crudo": 1.19,
+      "IC95% superior crudo": 1.87,
+      "p crudo": 0.001,
+      "RP ajustado": 1.43,
+      "IC95% inferior ajustado": 1.16,
+      "IC95% superior ajustado": 1.76,
+      "p ajustado": 0.001
+    },
+    {
+      "Término": "Uso de insulina (vs. solo ADO)",
+      "RP crudo": 1.34,
+      "IC95% inferior crudo": 1.13,
+      "IC95% superior crudo": 1.6,
+      "p crudo": 0.001,
+      "RP ajustado": 1.26,
+      "IC95% inferior ajustado": 1.07,
+      "IC95% superior ajustado": 1.48,
+      "p ajustado": 0.005
+    },
+    {
+      "Término": "Estado nutricional (IMC): Sobrepeso (vs. normal)",
+      "RP crudo": 0.85,
+      "IC95% inferior crudo": 0.66,
+      "IC95% superior crudo": 1.09,
+      "p crudo": 0.205,
+      "RP ajustado": 1.02,
+      "IC95% inferior ajustado": 0.81,
+      "IC95% superior ajustado": 1.29,
+      "p ajustado": 0.841
+    },
+    {
+      "Término": "Estado nutricional (IMC): Obesidad (vs. normal)",
+      "RP crudo": 1.04,
+      "IC95% inferior crudo": 0.83,
+      "IC95% superior crudo": 1.3,
+      "p crudo": 0.714,
+      "RP ajustado": 1.11,
+      "IC95% inferior ajustado": 0.91,
+      "IC95% superior ajustado": 1.36,
+      "p ajustado": 0.297
+    },
+    {
+      "Término": "Edad >= 65 años",
+      "RP crudo": 0.96,
+      "IC95% inferior crudo": 0.79,
+      "IC95% superior crudo": 1.17,
+      "p crudo": 0.701,
+      "RP ajustado": 1.01,
+      "IC95% inferior ajustado": 0.85,
+      "IC95% superior ajustado": 1.21,
+      "p ajustado": 0.899
+    },
+    {
+      "Término": "Sexo femenino (vs. masculino)",
+      "RP crudo": 1.19,
+      "IC95% inferior crudo": 0.98,
+      "IC95% superior crudo": 1.44,
+      "p crudo": 0.085,
+      "RP ajustado": 1.11,
+      "IC95% inferior ajustado": 0.92,
+      "IC95% superior ajustado": 1.32,
+      "p ajustado": 0.271
+    },
+    {
+      "Término": "Grado de instrucción: Primaria (vs. superior)",
+      "RP crudo": 1.31,
+      "IC95% inferior crudo": 1.03,
+      "IC95% superior crudo": 1.66,
+      "p crudo": 0.027,
+      "RP ajustado": 1.24,
+      "IC95% inferior ajustado": 1.0,
+      "IC95% superior ajustado": 1.53,
+      "p ajustado": 0.05
+    },
+    {
+      "Término": "Grado de instrucción: Secundaria (vs. superior)",
+      "RP crudo": 1.11,
+      "IC95% inferior crudo": 0.87,
+      "IC95% superior crudo": 1.4,
+      "p crudo": 0.403,
+      "RP ajustado": 1.03,
+      "IC95% inferior ajustado": 0.84,
+      "IC95% superior ajustado": 1.28,
+      "p ajustado": 0.753
+    }
+  ],
+  "spearman": {
+    "rho": 0.854194135113875,
+    "p": 3.03760566265671e-75
+  },
+  "controles_calidad": {
+    "Edad entre 18 y 100 años": true,
+    "IMC entre 15 y 60 kg/m2": true,
+    "HbA1c entre 4 y 18 %": true,
+    "Glucosa entre 40 y 600 mg/dL": true,
+    "Sin valores perdidos": true,
+    "Identificadores únicos": true
+  }
+}

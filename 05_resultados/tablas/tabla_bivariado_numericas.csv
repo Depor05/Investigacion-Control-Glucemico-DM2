@@ -1,0 +1,4 @@
+﻿Variable,Adecuado,Inadecuado,Prueba,Estadístico,p
+Edad (años),59.9 ± 11.7,61.4 ± 11.3,t de Student (Welch),1.02,0.3072
+Tiempo de enfermedad (años),6.0 (3.5–9.0),6.0 (3.0–10.0),U de Mann-Whitney,8142.5,0.6009
+IMC (kg/m²),28.6 ± 4.8,28.8 ± 4.8,t de Student (Welch),0.21,0.8345

@@ -1,0 +1,26 @@
+﻿Variable,Categoría,n,%
+Sexo,Femenino,150,57.7
+Sexo,Masculino,110,42.3
+Grupo de edad,< 65 años,160,61.5
+Grupo de edad,>= 65 años,100,38.5
+Grado de instrucción,Primaria,62,23.8
+Grado de instrucción,Secundaria,115,44.2
+Grado de instrucción,Superior,83,31.9
+Estado civil,Con pareja,155,59.6
+Estado civil,Sin pareja,105,40.4
+Tiempo de enfermedad,< 10 años,196,75.4
+Tiempo de enfermedad,>= 10 años,64,24.6
+Estado nutricional (IMC),Normal,59,22.7
+Estado nutricional (IMC),Sobrepeso,98,37.7
+Estado nutricional (IMC),Obesidad,103,39.6
+Actividad física,Activo,97,37.3
+Actividad física,Inactivo,163,62.7
+Tratamiento,ADO,165,63.5
+Tratamiento,Insulina,28,10.8
+Tratamiento,ADO + insulina,67,25.8
+Hipertensión arterial,No,183,70.4
+Hipertensión arterial,Sí,77,29.6
+Adherencia (Morisky-Green),Adherente,122,46.9
+Adherencia (Morisky-Green),No adherente,138,53.1
+Control glucémico (HbA1c),Adecuado,95,36.5
+Control glucémico (HbA1c),Inadecuado,165,63.5
