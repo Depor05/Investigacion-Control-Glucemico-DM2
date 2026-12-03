@@ -1,5 +1,7 @@
 # Flujo reproducible: cada cambio en los scripts vuelve a generar la base
-# simulada, el análisis, las figuras, el Excel y el informe (Word y PDF).
+# simulada, el análisis, los gráficos y el Excel; además mantiene las
+# figuras del informe final actualizadas y exporta el informe a PDF.
+# Los cambios se guardan con el usuario del repositorio (Depor05).
 name: Analisis reproducible
 
 on:
@@ -9,6 +11,7 @@ on:
       - "scripts/**"
       - "requirements.txt"
       - ".github/workflows/analisis.yml"
+      - "06_informe_final/*.docx"
   workflow_dispatch:
 
 permissions:
@@ -23,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v6
         with:
@@ -31,7 +36,7 @@ jobs:
       - name: Instalar dependencias de Python
         run: pip install -r requirements.txt
 
-      - name: Instalar LibreOffice (conversion a PDF)
+      - name: Instalar LibreOffice (exportacion a PDF)
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation
@@ -45,14 +50,29 @@ jobs:
       - name: 2b. Graficos descriptivos
         run: python scripts/02b_graficos_descriptivos.py
 
-      - name: 3. Informe final (Word y PDF)
-        run: python scripts/03_generar_informe.py
+      - name: 3. Actualizar figuras del informe y exportar PDF
+        run: python scripts/03_actualizar_informe.py
+
+      - name: Descartar archivos Excel sin cambios reales
+        run: |
+          python - <<'PY'
+          import io, subprocess, zipfile
+          cambiados = subprocess.run(["git", "diff", "--name-only"], capture_output=True,
+                                     text=True).stdout.split()
+          for ruta in [r for r in cambiados if r.endswith(".xlsx")]:
+              previo = subprocess.run(["git", "show", f"HEAD:{ruta}"], capture_output=True).stdout
+              def partes(datos):
+                  z = zipfile.ZipFile(io.BytesIO(datos))
+                  return {n: z.read(n) for n in z.namelist() if n != "docProps/core.xml"}
+              if previo and partes(previo) == partes(open(ruta, "rb").read()):
+                  subprocess.run(["git", "checkout", "--", ruta], check=True)
+          PY
 
       - name: Guardar resultados en el repositorio
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Depor05"
+          git config user.email "364221523+Depor05@users.noreply.github.com"
           git add 03_base_de_datos 04_analisis_estadistico 05_resultados 06_informe_final
-          git diff --cached --quiet || git commit -m "Resultados generados automaticamente (base, analisis, figuras e informe)"
+          git diff --cached --quiet || git commit -m "Actualizar resultados, graficos e informe en PDF"
           git pull --rebase
           git push

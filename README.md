@@ -1,8 +1,21 @@
 # Factores asociados al control glucémico inadecuado en pacientes con diabetes mellitus tipo 2 – Lima, 2026
 
-> **Proyecto académico** del curso de Métodos Estadísticos (Universidad Privada San Juan Bautista).
+> **Proyecto académico** del curso Sistematización y métodos estadísticos (Universidad Privada San Juan Bautista).
 > La base de datos es **simulada** con fines exclusivamente educativos: no contiene información de pacientes reales
 > y sus resultados no deben usarse para tomar decisiones clínicas.
+
+## Autores
+
+**Universidad Privada San Juan Bautista** – Facultad de Ciencias de la Salud – Escuela Profesional de Medicina Humana
+**Asignatura:** Sistematización y métodos estadísticos – **Ciclo:** V – Lima, Perú, 2026
+
+**Docente de la asignatura:** Castro Lopez, Segundo Vicente
+
+**Alumnos:**
+- Lovon Ventura, Carla Fernanda
+- Medrano Flores, Ruddy Isabel
+- Franco Lobaton, Summy Zaray
+- Pichihua Romero, Erick Efrain
 
 ## Descripción del proyecto
 
@@ -64,9 +77,9 @@ El detalle está en [05_resultados](05_resultados/) y en el [informe final](06_i
 | [03_base_de_datos](03_base_de_datos/) | Base de datos simulada en Excel y CSV |
 | [04_analisis_estadistico](04_analisis_estadistico/) | Plan de análisis, libro de Excel y **gráficos descriptivos** ([graficos/](04_analisis_estadistico/graficos/)) |
 | [05_resultados](05_resultados/) | Tablas ([tablas/](05_resultados/tablas/)), **figuras finales** ([figuras/](05_resultados/figuras/)) e interpretación |
-| [06_informe_final](06_informe_final/) | Informe académico en Word y PDF |
+| [06_informe_final](06_informe_final/) | Informe final de los alumnos en Word y PDF |
 | [07_referencias](07_referencias/) | Referencias y matriz bibliográfica |
-| [scripts](scripts/) | Código reproducible (simulación, análisis, gráficos e informe) |
+| [scripts](scripts/) | Código reproducible (simulación, análisis, gráficos y actualización del informe) |
 
 ## Cómo reproducir el análisis
 
@@ -75,12 +88,12 @@ pip install -r requirements.txt
 python scripts/01_simular_base_datos.py       # base simulada (semilla 2026)
 python scripts/02_analisis_estadistico.py     # tablas, figuras finales y Excel de análisis
 python scripts/02b_graficos_descriptivos.py   # gráficos descriptivos por variable
-python scripts/03_generar_informe.py          # informe final en Word (y PDF si hay LibreOffice)
+python scripts/03_actualizar_informe.py       # figuras del informe y exportación a PDF
 ```
 
 Además, el flujo de **GitHub Actions** (`.github/workflows/analisis.yml`) ejecuta los scripts automáticamente
-cada vez que se modifica el código y guarda los resultados en el repositorio.
+cada vez que se modifica el código o el informe, y guarda los resultados con el usuario Depor05.
 
 ## Estado del proyecto
 
-Versión 1.1 – completo (datos simulados).
+Versión 1.2 – informe final de los alumnos incorporado (datos simulados).
