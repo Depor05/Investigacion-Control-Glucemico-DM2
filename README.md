@@ -49,6 +49,10 @@ en consultorio externo de un hospital público de Lima Metropolitana, 2026.
   - **Uso de insulina:** RPa 1.26 (1.07–1.48)
 - Sexo, edad, estado nutricional, hipertensión y tiempo de enfermedad no mostraron asociación significativa.
 
+![Distribución de la HbA1c](05_resultados/figuras/fig1_distribucion_hba1c.png)
+
+![Factores asociados al control inadecuado](05_resultados/figuras/fig4_forest_rp_ajustadas.png)
+
 El detalle está en [05_resultados](05_resultados/) y en el [informe final](06_informe_final/).
 
 ## Estructura del repositorio
@@ -58,25 +62,25 @@ El detalle está en [05_resultados](05_resultados/) y en el [informe final](06_i
 | [01_protocolo](01_protocolo/) | Planteamiento del problema, objetivos, justificación, hipótesis y metodología |
 | [02_instrumentos](02_instrumentos/) | Ficha de recolección, test de Morisky-Green y diccionario de variables |
 | [03_base_de_datos](03_base_de_datos/) | Base de datos simulada en Excel y CSV |
-| [04_analisis_estadistico](04_analisis_estadistico/) | Plan de análisis y libro de Excel con tablas y gráficos |
-| [05_resultados](05_resultados/) | Tablas, figuras e interpretación de resultados |
+| [04_analisis_estadistico](04_analisis_estadistico/) | Plan de análisis, libro de Excel y **gráficos descriptivos** ([graficos/](04_analisis_estadistico/graficos/)) |
+| [05_resultados](05_resultados/) | Tablas ([tablas/](05_resultados/tablas/)), **figuras finales** ([figuras/](05_resultados/figuras/)) e interpretación |
 | [06_informe_final](06_informe_final/) | Informe académico en Word y PDF |
 | [07_referencias](07_referencias/) | Referencias y matriz bibliográfica |
-| [scripts](scripts/) | Código reproducible (simulación, análisis e informe) |
-| datos, documentos, graficos, resultados | Carpetas heredadas de la plantilla del curso |
+| [scripts](scripts/) | Código reproducible (simulación, análisis, gráficos e informe) |
 
 ## Cómo reproducir el análisis
 
 ```bash
 pip install -r requirements.txt
-python scripts/01_simular_base_datos.py     # genera la base simulada (semilla 2026)
-python scripts/02_analisis_estadistico.py   # tablas, figuras y Excel de análisis
-python scripts/03_generar_informe.py        # informe final en Word (y PDF si hay LibreOffice)
+python scripts/01_simular_base_datos.py       # base simulada (semilla 2026)
+python scripts/02_analisis_estadistico.py     # tablas, figuras finales y Excel de análisis
+python scripts/02b_graficos_descriptivos.py   # gráficos descriptivos por variable
+python scripts/03_generar_informe.py          # informe final en Word (y PDF si hay LibreOffice)
 ```
 
-Además, el flujo de **GitHub Actions** (`.github/workflows/analisis.yml`) ejecuta los tres scripts
-automáticamente cada vez que se modifica el código y guarda los resultados en el repositorio.
+Además, el flujo de **GitHub Actions** (`.github/workflows/analisis.yml`) ejecuta los scripts automáticamente
+cada vez que se modifica el código y guarda los resultados en el repositorio.
 
 ## Estado del proyecto
 
-Versión 1.0 – completo (datos simulados).
+Versión 1.1 – completo (datos simulados).
